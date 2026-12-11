@@ -199,6 +199,10 @@ GitHub Actions
     alt="Top Languages" />
 </p>
 
+<p align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YefersonVelandia&theme=tokyonight&hide_border=true" />
+</p>
+
 🤝 Let's Connect
 
 I'm open to new professional opportunities, challenging projects, and collaborations with engineering teams around the world.
