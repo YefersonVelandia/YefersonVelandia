@@ -191,12 +191,12 @@ GitHub Actions
 📊 GitHub Statistics
 
 <p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YefersonVelandia&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YefersonVelandia&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YefersonVelandia&theme=tokyonight&hide_border=true" />
+  <img height="165"
+    src="https://gitshine.com/api?username=YefersonVelandia&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
+    alt="GitHub Stats" />
+  <img height="165"
+    src="https://gitshine.com/api/top-langs/?username=YefersonVelandia&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Top Languages" />
 </p>
 
 🤝 Let's Connect
@@ -212,7 +212,7 @@ I'm open to new professional opportunities, challenging projects, and collaborat
 </a>
 </p>
 
-📫 Email: **your-email@example.com**
+📫 Email: **yefersonvelandia4@gmail.com**
 
 <p align="center">
 <i>"Great software is not just about writing code. It's about solving problems, designing systems, and creating value."</i>
